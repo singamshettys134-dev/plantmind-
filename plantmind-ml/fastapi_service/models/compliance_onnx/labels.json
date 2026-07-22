@@ -1,0 +1,13 @@
+{
+  "id2label": {
+    "0": "conform",
+    "1": "deviate",
+    "2": "needs_review"
+  },
+  "label2id": {
+    "conform": 0,
+    "deviate": 1,
+    "needs_review": 2
+  },
+  "max_length": 128
+}

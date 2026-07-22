@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+*.log
+
+# Python / FastAPI service
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ONNX model weights — too large for GitHub, keep local only
+**/*.onnx

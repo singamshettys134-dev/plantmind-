@@ -1,0 +1,29 @@
+{
+  "id2label": {
+    "0": "O",
+    "1": "B-DATE",
+    "2": "I-DATE",
+    "3": "B-EQUIPMENT",
+    "4": "I-EQUIPMENT",
+    "5": "B-LOCATION",
+    "6": "I-LOCATION",
+    "7": "B-PERSON",
+    "8": "I-PERSON",
+    "9": "B-REGULATION",
+    "10": "I-REGULATION"
+  },
+  "label2id": {
+    "O": 0,
+    "B-DATE": 1,
+    "I-DATE": 2,
+    "B-EQUIPMENT": 3,
+    "I-EQUIPMENT": 4,
+    "B-LOCATION": 5,
+    "I-LOCATION": 6,
+    "B-PERSON": 7,
+    "I-PERSON": 8,
+    "B-REGULATION": 9,
+    "I-REGULATION": 10
+  },
+  "max_length": 96
+}
